@@ -1,0 +1,10 @@
+
+for i in range(5):    
+
+   a = input("Please enter the group name:")
+   b = int(input("Please enter the Size of the group:"))
+   c= input("Please enter the date of the competition:")
+   d = input("Please enter the type of medal:")
+   e = input("Please enter the venue:")
+   Apple = (a,b,c,d,e)
+   print(Apple)
